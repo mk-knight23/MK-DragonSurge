@@ -1,3 +1,5 @@
+![MK-DragonSurge — project banner](assets/banner.svg)
+
 # Dragon Surge
 
 A neon-arcade **endless runner** built with Vue 3 and HTML Canvas. Pilot a
